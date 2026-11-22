@@ -1,0 +1,21 @@
+{
+  "board": "nrf9151dk/nrf9151/ns",
+  "sdk": "/opt/nordic/ncs/v3.4.2",
+  "toolchain": "/opt/nordic/ncs/toolchains/fa36dcc52a",
+  "build_directory": "/tmp/bluesense-a06g55vg/build",
+  "source_sha256": {
+    "CMakeLists.txt": "fa50f66daa982b4a0f3f0e341157369c3d70665bc1de5a049e3f3c611f47b133",
+    "boards/nrf9151dk_nrf9151_ns.overlay": "60fc2a5aad03adb2d4181e95d3894e386db22179f33a67b6f995915bc27c945e",
+    "prj.conf": "36ec2865d419600916ff8f7211e0f4c96831eda7c04d125bebe73441b3121097",
+    "src/app_config.h": "753f569ecfbfe11d51896600e93f1935eaf0ae3c0f30db33b02d98d08a3774ab",
+    "src/cellular.c": "da7bc9d62d91f110ebf69fcac4cd6200357ab3385beff9313f6684b4e8d3507a",
+    "src/cellular.h": "3b839cc2516b699b211406db4876d1a499403936bc8605c617c5871140555d4d",
+    "src/main.c": "30da8983467a711ae413218139a4b06eb0ba3e687b9b4f4ceda12e0c0b41c058",
+    "src/sensors.c": "fe1630013c2617fb8cfd4fca6083f32c401072298c6e78cc59850a23b901ebef",
+    "src/sensors.h": "83386131b6970fee858772a6714b0ec7a06588e4f71da7c7f00b102a5bc8b55c",
+    "src/telemetry.c": "39db90bc3ffee63f303daa9996c4d730dfba53996791e046859823cdcf65fb30",
+    "src/telemetry.h": "ed26e45d665bccc2e8217f8eadae27a296355be773d17e69ac785309b814ba29",
+    "sysbuild.conf": "9b2dd18ccece920aff216ad22d4c47769d4fc34c33e44c3cc4242ff5c07c5dfb"
+  },
+  "merged_hex_sha256": "8bebe141dc53be3ca9a35130e5708245658eba26157326d9e6f7b6eea4bffb9e"
+}

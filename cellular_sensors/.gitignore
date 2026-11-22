@@ -1,0 +1,5 @@
+firmware/build*/
+server/server
+tests/.build/
+__pycache__/
+.DS_Store
