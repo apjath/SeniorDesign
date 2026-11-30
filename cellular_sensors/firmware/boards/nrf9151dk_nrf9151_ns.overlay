@@ -1,0 +1,77 @@
+
+/*
+ * DFRobot SEN0189 turbidity sensor on the nRF9151 DK.
+ *
+ * Sensor analog output -> voltage divider -> Arduino A0 (P0.14 = AIN1).
+ */
+
+#include <zephyr/dt-bindings/pinctrl/nrf-pinctrl.h>
+
+/ {
+    zephyr,user {
+        io-channels = <&adc 0>;
+    };
+
+    /* DFRobot SEN0511 waterproof DS18B20 on a bit-banged 1-Wire bus.
+     * Blue (DATA) wire -> Arduino D2 (P0.02), with an external 4.7 kOhm
+     * pull-up from DATA to the DK's VDD pin (NOT to 5 V).
+     */
+    w1_0: w1 {
+        compatible = "zephyr,w1-gpio";
+        gpios = <&gpio0 2 (GPIO_ACTIVE_HIGH | GPIO_OPEN_DRAIN | GPIO_PULL_UP)>;
+        status = "okay";
+
+        ds18b20: ds18b20 {
+            compatible = "maxim,ds18b20";
+            family-code = <0x28>;
+            resolution = <12>;
+            status = "okay";
+        };
+    };
+};
+
+&adc {
+    #address-cells = <1>;
+    #size-cells = <0>;
+    status = "okay";
+
+    channel@0 {
+        reg = <0>;
+
+        /* Internal 0.6 V reference with 1/6 gain.
+         * Nominal ADC measurement range: 0 to 3.6 V.
+         * Physical pin voltage must not exceed VDD_GPIO.
+         */
+        zephyr,gain = "ADC_GAIN_1_6";
+        zephyr,reference = "ADC_REF_INTERNAL";
+        zephyr,acquisition-time =
+            <ADC_ACQ_TIME(ADC_ACQ_TIME_MICROSECONDS, 40)>;
+        zephyr,input-positive = <NRF_SAADC_AIN1>;
+        zephyr,resolution = <12>;
+    };
+};
+
+/* Remove UART0 hardware flow control to free P0.14 */
+
+&pinctrl {
+    uart0_no_flow: uart0_no_flow {
+        group1 {
+            psels = <NRF_PSEL(UART_TX, 0, 27)>,
+                    <NRF_PSEL(UART_RX, 0, 26)>;
+        };
+    };
+
+    uart0_no_flow_sleep: uart0_no_flow_sleep {
+        group1 {
+            psels = <NRF_PSEL(UART_TX, 0, 27)>,
+                    <NRF_PSEL(UART_RX, 0, 26)>;
+            low-power-enable;
+        };
+    };
+};
+
+&uart0 {
+    /delete-property/ hw-flow-control;
+    pinctrl-0 = <&uart0_no_flow>;
+    pinctrl-1 = <&uart0_no_flow_sleep>;
+};

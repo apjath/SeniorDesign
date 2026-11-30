@@ -1,0 +1,678 @@
+-- west build: generating a build system
+Loading Zephyr module(s) (Zephyr base): sysbuild_default
+-- Found Python3: /opt/nordic/ncs/toolchains/fa36dcc52a/opt/python@3.12/bin/python3.12 (found suitable version "3.12.4", minimum required is "3.12") found components: Interpreter
+-- Cache files will be written to: /tmp/bluesense-a06g55vg/cache
+-- Found west (found suitable version "1.5.0", minimum required is "0.14.0")
+-- Board: nrf9151dk, qualifiers: nrf9151/ns
+
+warning: Deprecated symbol PARTITION_MANAGER is enabled.
+
+Parsing /opt/nordic/ncs/v3.4.2/zephyr/share/sysbuild/Kconfig
+Loaded configuration '/tmp/bluesense-a06g55vg/build/_sysbuild/empty.conf'
+Merged configuration '/tmp/bluesense-a06g55vg/firmware/sysbuild.conf'
+Configuration saved to '/tmp/bluesense-a06g55vg/build/zephyr/.config'
+Kconfig header saved to '/tmp/bluesense-a06g55vg/build/_sysbuild/autoconf.h'
+-- 
+   ******************************
+   * Running CMake for firmware *
+   ******************************
+
+Loading Zephyr default modules (Zephyr base).
+-- Application: /tmp/bluesense-a06g55vg/firmware
+-- CMake version: 4.2.1
+-- Found Python3: /opt/nordic/ncs/toolchains/fa36dcc52a/opt/python@3.12/bin/python3.12 (found suitable version "3.12.4", minimum required is "3.12") found components: Interpreter
+-- Cache files will be written to: /tmp/bluesense-a06g55vg/build/firmware/.cache
+-- Zephyr version: 4.4.2 (/opt/nordic/ncs/v3.4.2/zephyr)
+-- Found west (found suitable version "1.5.0", minimum required is "0.14.0")
+-- Board: nrf9151dk, qualifiers: nrf9151/ns
+-- Found host-tools: zephyr 1.0.1 (/opt/nordic/ncs/toolchains/fa36dcc52a/opt/zephyr-sdk)
+-- Found toolchain: zephyr 1.0.1 (/opt/nordic/ncs/toolchains/fa36dcc52a/opt/zephyr-sdk)
+-- Found Dtc: /opt/nordic/ncs/toolchains/fa36dcc52a/bin/dtc (found suitable version "1.6.1", minimum required is "1.4.6")
+-- Found BOARD.dts: /opt/nordic/ncs/v3.4.2/zephyr/boards/nordic/nrf9151dk/nrf9151dk_nrf9151_ns.dts
+-- Found devicetree overlay: /tmp/bluesense-a06g55vg/firmware/boards/nrf9151dk_nrf9151_ns.overlay
+-- Generated zephyr.dts: /tmp/bluesense-a06g55vg/build/firmware/zephyr/zephyr.dts
+-- Generated pickled edt: /tmp/bluesense-a06g55vg/build/firmware/zephyr/edt.pickle
+-- Generated devicetree_generated.h: /tmp/bluesense-a06g55vg/build/firmware/zephyr/include/generated/zephyr/devicetree_generated.h
+
+warning: Deprecated symbol PARTITION_MANAGER_ENABLED is enabled.
+
+
+warning: Experimental symbol TFM_EXPERIMENTAL is enabled.
+
+Parsing /opt/nordic/ncs/v3.4.2/zephyr/Kconfig
+Loaded configuration '/opt/nordic/ncs/v3.4.2/zephyr/boards/nordic/nrf9151dk/nrf9151dk_nrf9151_ns_defconfig'
+Merged configuration '/tmp/bluesense-a06g55vg/firmware/prj.conf'
+Merged configuration '/tmp/bluesense-a06g55vg/build/firmware/zephyr/.config.sysbuild'
+Configuration saved to '/tmp/bluesense-a06g55vg/build/firmware/zephyr/.config'
+Kconfig header saved to '/tmp/bluesense-a06g55vg/build/firmware/zephyr/include/generated/zephyr/autoconf.h'
+-- Found GnuLd: /opt/nordic/ncs/toolchains/fa36dcc52a/opt/zephyr-sdk/gnu/arm-zephyr-eabi/arm-zephyr-eabi/bin/ld.bfd (found version "2.43.1")
+-- The C compiler identification is GNU 14.3.0
+-- The CXX compiler identification is GNU 14.3.0
+-- The ASM compiler identification is GNU
+-- Found assembler: /opt/nordic/ncs/toolchains/fa36dcc52a/opt/zephyr-sdk/gnu/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc
+-- Found Python3: /opt/nordic/ncs/toolchains/fa36dcc52a/opt/python@3.12/bin/python3.12 (found version "3.12.4") found components: Interpreter
+-- Performing Test C_COMPILER_SUPPORTS_WFORMAT_SIGNEDNESS
+-- Performing Test C_COMPILER_SUPPORTS_WFORMAT_SIGNEDNESS - Success
+-- Using ccache: /opt/nordic/ncs/toolchains/fa36dcc52a/bin/ccache
+-- Found gen_kobject_list: /opt/nordic/ncs/v3.4.2/zephyr/scripts/build/gen_kobject_list.py
+-- Configuring done (7.8s)
+-- Generating done (0.4s)
+-- Build files have been written to: /tmp/bluesense-a06g55vg/build/firmware
+Dropping partition 'nrf_modem_lib_trace' since its size is 0.
+Dropping partition 'nonsecure_storage' since it is empty.
+CMake Warning at /opt/nordic/ncs/v3.4.2/nrf/sysbuild/CMakeLists.txt:1243 (message):
+
+
+      -----------------------------------------------------------------------------------
+      --- WARNING: SB_CONFIG_PARTITION_MANAGER is enabled, partition manager has been ---
+      --- deprecated and boards should be updated to use DTS-based partitioning, see  ---
+      --- the migration guide for more details on this.                               ---
+      -----------------------------------------------------------------------------------
+      
+Call Stack (most recent call first):
+  cmake/modules/sysbuild_extensions.cmake:820 (nrf_POST_CMAKE)
+  cmake/modules/sysbuild_extensions.cmake:820 (cmake_language)
+  cmake/modules/sysbuild_images.cmake:46 (sysbuild_module_call)
+  cmake/modules/sysbuild_default.cmake:21 (include)
+  /opt/nordic/ncs/v3.4.2/zephyr/share/zephyr-package/cmake/ZephyrConfig.cmake:75 (include)
+  /opt/nordic/ncs/v3.4.2/zephyr/share/zephyr-package/cmake/ZephyrConfig.cmake:92 (include_boilerplate)
+  /opt/nordic/ncs/v3.4.2/zephyr/share/sysbuild-package/cmake/SysbuildConfig.cmake:8 (include)
+  template/CMakeLists.txt:10 (find_package)
+
+
+-- Configuring done (10.4s)
+-- Generating done (0.0s)
+-- Build files have been written to: /tmp/bluesense-a06g55vg/build
+-- west build: building application
+[1/10] Creating directories for 'firmware'
+[2/10] No download step for 'firmware'
+[3/10] No update step for 'firmware'
+[4/10] No patch step for 'firmware'
+[5/10] No configure step for 'firmware'
+[5/10] Performing build step for 'firmware'
+[1/349] Preparing syscall dependency handling
+
+[2/349] Generating ../../zephyr/include/generated/ncs_commit.h
+[3/349] Generating ../../zephyr/include/generated/zephyr_commit.h
+[4/349] Generating ../../zephyr/include/generated/ncs_version.h
+[5/349] Generating include/generated/zephyr/version.h
+-- Zephyr version: 4.4.2 (/opt/nordic/ncs/v3.4.2/zephyr), build: ncs-v3.4.2
+[6/349] Generating misc/generated/syscalls_subdirs.trigger
+[7/349] Generating misc/generated/syscalls.json, misc/generated/struct_tags.json
+[8/349] Generating ../../tfm/CMakeCache.txt
+-- Found Git: /opt/nordic/ncs/toolchains/fa36dcc52a/bin/git (found version "2.52.0")
+-- The C compiler identification is GNU 14.3.0
+-- The CXX compiler identification is GNU 14.3.0
+-- The ASM compiler identification is GNU
+-- Found assembler: /opt/nordic/ncs/toolchains/fa36dcc52a/opt/zephyr-sdk/gnu/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc
+-- Found Python3: /opt/nordic/ncs/toolchains/fa36dcc52a/opt/python@3.12/bin/python3.12 (found version "3.12.4") found components: Interpreter
+-- Found Python3: /opt/nordic/ncs/toolchains/fa36dcc52a/opt/python@3.12/bin/python3.12 (found suitable version "3.12.4", minimum required is "3.12") found components: Interpreter
+-- Cache files will be written to: /opt/nordic/ncs/v3.4.2/zephyr/.cache
+-- Found Python3: /opt/nordic/ncs/toolchains/fa36dcc52a/opt/python@3.12/bin/python3.12 (found version "3.12.4") found components: Interpreter
+CMake Warning (dev) at /opt/nordic/ncs/v3.4.2/nrf/modules/trusted-firmware-m/tfm_boards/nrf9120/CMakeLists.txt:24 (install):
+  Policy CMP0177 is not set: install() DESTINATION paths are normalized.  Run
+  "cmake --help-policy CMP0177" for policy details.  Use the cmake_policy
+  command to set the policy and suppress this warning.
+This warning is for project developers.  Use -Wno-dev to suppress it.
+
+-- Configuring done (0.7s)
+-- Generating done (0.1s)
+CMake Warning:
+  Manually-specified variables were not used by the project:
+
+    QCBOR_PATH
+    TFM_CREATE_SIGNING_LAYOUT_OBJECTS
+    T_COSE_PATH
+
+
+-- Build files have been written to: /tmp/bluesense-a06g55vg/build/firmware/tfm
+[9/349] Generating include/generated/device-api-sections.ld, include/generated/device-api-sections.cmake
+[10/349] Generating include/generated/zephyr/syscall_dispatch.c, include/generated/zephyr/syscall_exports_llext.c, syscall_weakdefs_llext.c, include/generated/zephyr/syscall_list.h
+[11/349] Generating include/generated/zephyr/driver-validation.h
+[12/349] Generating include/generated/zephyr/kobj-types-enum.h, include/generated/zephyr/otype-to-str.h, include/generated/zephyr/otype-to-size.h
+[13/349] Creating directories for 'tfm'
+[14/349] No download step for 'tfm'
+[15/349] No update step for 'tfm'
+[16/349] No patch step for 'tfm'
+[17/349] No configure step for 'tfm'
+[17/349] Performing build step for 'tfm'
+[1/195] Building C object platform/CMakeFiles/platform_crypto_keys.dir/ext/common/syscalls_stub.o
+[2/195] Building C object platform/CMakeFiles/platform_s.dir/opt/nordic/ncs/v3.4.2/nrf/modules/trusted-firmware-m/tfm_boards/common/assert.o
+[3/195] Building C object platform/CMakeFiles/platform_s.dir/opt/nordic/ncs/v3.4.2/modules/hal/nordic/nrfx/bsp/stable/mdk/system_nrf91.o
+[4/195] Building C object platform/CMakeFiles/platform_s.dir/ext/target/nordic_nrf/common/core/native_drivers/mpu_armv8m_drv.o
+[5/195] Building C object platform/CMakeFiles/platform_s.dir/opt/nordic/ncs/v3.4.2/nrf/modules/trusted-firmware-m/tfm_boards/common/tfm_hal_platform.o
+[6/195] Building C object platform/CMakeFiles/platform_s.dir/ext/target/nordic_nrf/common/core/nrf_exception_info.o
+[7/195] Building C object platform/CMakeFiles/platform_s.dir/ext/target/nordic_nrf/common/core/nrfx_glue.o
+[8/195] Building C object platform/CMakeFiles/platform_s.dir/ext/target/nordic_nrf/common/core/services/src/tfm_ioctl_core_s_api.o
+[9/195] Building C object platform/CMakeFiles/platform_s.dir/ext/target/nordic_nrf/common/core/cmsis_drivers/Driver_Flash.o
+[10/195] Building C object platform/CMakeFiles/platform_s.dir/ext/target/nordic_nrf/common/core/native_drivers/spu.o
+[11/195] Building C object platform/CMakeFiles/platform_s.dir/opt/nordic/ncs/v3.4.2/nrf/modules/trusted-firmware-m/tfm_boards/common/dummy_provisioning.o
+[12/195] Building C object platform/CMakeFiles/platform_crypto_keys.dir/opt/nordic/ncs/v3.4.2/nrf/modules/trusted-firmware-m/tfm_boards/common/crypto_keys.o
+[13/195] Building C object platform/CMakeFiles/platform_s.dir/opt/nordic/ncs/v3.4.2/modules/hal/nordic/nrfx/drivers/src/nrfx_nvmc.o
+[14/195] Building C object platform/CMakeFiles/platform_s.dir/ext/target/nordic_nrf/common/core/cmsis_drivers/Driver_USART.o
+[15/195] Building C object platform/CMakeFiles/platform_s.dir/ext/common/tfm_hal_ps.o
+[16/195] Building C object platform/CMakeFiles/platform_s.dir/ext/common/tfm_hal_its.o
+[17/195] Building C object platform/CMakeFiles/platform_s.dir/ext/common/tfm_hal_spm_logdev_peripheral.o
+[18/195] Building C object platform/CMakeFiles/platform_s.dir/ext/common/template/nv_counters.o
+[19/195] Building C object platform/CMakeFiles/platform_s.dir/ext/common/template/tfm_shared_measurement_data.o
+[20/195] Building C object platform/CMakeFiles/platform_s.dir/ext/common/template/tfm_rotpk.o
+[21/195] Building C object platform/CMakeFiles/platform_s.dir/opt/nordic/ncs/v3.4.2/nrf/lib/hw_unique_key/hw_unique_key_cc3xx_kmu.o
+[22/195] Building C object platform/CMakeFiles/platform_s.dir/ext/common/uart_stdout.o
+[23/195] Building C object platform/CMakeFiles/platform_s.dir/ext/target/nordic_nrf/common/core/services/src/tfm_platform_hal_ioctl.o
+[24/195] Building C object platform/CMakeFiles/platform_s.dir/opt/nordic/ncs/v3.4.2/nrf/lib/hw_unique_key/hw_unique_key_cc3xx.o
+[25/195] Building C object platform/CMakeFiles/platform_s.dir/ext/common/tfm_boot_measurement.o
+[26/195] Building C object platform/CMakeFiles/platform_s.dir/ext/common/exception_info.o
+[27/195] Building C object platform/CMakeFiles/platform_s.dir/ext/common/template/flash_otp_nv_counters_backend.o
+[28/195] Building C object platform/CMakeFiles/platform_s.dir/ext/common/template/otp_flash.o
+[29/195] Building C object platform/CMakeFiles/platform_s.dir/ext/common/syscalls_stub.o
+[30/195] Building C object platform/CMakeFiles/platform_s.dir/__/lib/fih/src/fih.o
+[31/195] Linking C static library platform/libplatform_crypto_keys.a
+[32/195] Building C object platform/CMakeFiles/platform_s.dir/__/lib/tfm_log/src/tfm_log.o
+[33/195] Building C object secure_fw/partitions/platform/CMakeFiles/tfm_psa_rot_partition_platform.dir/__/__/__/generated/secure_fw/partitions/platform/auto_generated/intermedia_tfm_platform.o
+[34/195] Building C object secure_fw/partitions/platform/CMakeFiles/tfm_psa_rot_partition_platform.dir/__/__/__/platform/ext/common/syscalls_stub.o
+[35/195] Building C object platform/CMakeFiles/platform_s.dir/ext/common/tfm_fatal_error.o
+[36/195] Building C object platform/CMakeFiles/platform_s.dir/opt/nordic/ncs/v3.4.2/nrf/modules/trusted-firmware-m/tfm_boards/common/tfm_hal_reset_halt.o
+[37/195] Building C object secure_fw/partitions/platform/CMakeFiles/tfm_psa_rot_partition_platform.dir/platform_sp.o
+[38/195] Building C object secure_fw/partitions/internal_trusted_storage/CMakeFiles/tfm_psa_rot_partition_its.dir/flash/its_flash.o
+[39/195] Building C object secure_fw/partitions/internal_trusted_storage/CMakeFiles/tfm_psa_rot_partition_its.dir/tfm_its_req_mngr.o
+[40/195] Building C object platform/CMakeFiles/platform_s.dir/opt/nordic/ncs/v3.4.2/nrf/modules/trusted-firmware-m/tfm_boards/common/ns_fault_service.o
+[41/195] Building C object platform/CMakeFiles/platform_s.dir/opt/nordic/ncs/v3.4.2/nrf/modules/trusted-firmware-m/tfm_boards/src/tfm_ioctl_s_api.o
+[42/195] Building C object secure_fw/partitions/internal_trusted_storage/CMakeFiles/tfm_psa_rot_partition_its.dir/its_utils.o
+[43/195] Building C object secure_fw/partitions/internal_trusted_storage/CMakeFiles/tfm_psa_rot_partition_its.dir/tfm_internal_trusted_storage.o
+[44/195] Building C object platform/CMakeFiles/platform_s.dir/opt/nordic/ncs/v3.4.2/nrf/modules/trusted-firmware-m/tfm_boards/src/tfm_platform_system.o
+[45/195] Building C object secure_fw/partitions/internal_trusted_storage/CMakeFiles/tfm_psa_rot_partition_its.dir/flash/its_flash_ram.o
+[46/195] Building C object secure_fw/partitions/internal_trusted_storage/CMakeFiles/tfm_psa_rot_partition_its.dir/flash/its_flash_nand.o
+[47/195] Building C object secure_fw/partitions/internal_trusted_storage/CMakeFiles/tfm_psa_rot_partition_its.dir/__/__/__/generated/secure_fw/partitions/internal_trusted_storage/auto_generated/intermedia_tfm_internal_trusted_storage.o
+[48/195] Building C object secure_fw/partitions/internal_trusted_storage/CMakeFiles/tfm_psa_rot_partition_its.dir/__/__/__/platform/ext/common/syscalls_stub.o
+[49/195] Building C object secure_fw/partitions/internal_trusted_storage/CMakeFiles/tfm_psa_rot_partition_its.dir/flash/its_flash_nor.o
+[50/195] Building C object secure_fw/partitions/protected_storage/CMakeFiles/tfm_app_rot_partition_ps.dir/tfm_ps_req_mngr.o
+[51/195] Building C object secure_fw/partitions/internal_trusted_storage/CMakeFiles/tfm_psa_rot_partition_its.dir/flash_fs/its_flash_fs_dblock.o
+[52/195] Building C object secure_fw/partitions/protected_storage/CMakeFiles/tfm_app_rot_partition_ps.dir/ps_utils.o
+[53/195] Building C object secure_fw/partitions/protected_storage/CMakeFiles/tfm_app_rot_partition_ps.dir/tfm_protected_storage.o
+[54/195] Building C object secure_fw/partitions/internal_trusted_storage/CMakeFiles/tfm_psa_rot_partition_its.dir/flash_fs/its_flash_fs.o
+[55/195] Building C object secure_fw/partitions/protected_storage/CMakeFiles/tfm_app_rot_partition_ps.dir/__/__/__/generated/secure_fw/partitions/protected_storage/auto_generated/intermedia_tfm_protected_storage.o
+[56/195] Building C object secure_fw/partitions/protected_storage/CMakeFiles/tfm_app_rot_partition_ps.dir/ps_encrypted_object.o
+[57/195] Building C object secure_fw/partitions/protected_storage/CMakeFiles/tfm_app_rot_partition_ps.dir/ps_object_system.o
+[58/195] Building C object secure_fw/partitions/protected_storage/CMakeFiles/tfm_app_rot_partition_ps.dir/nv_counters/ps_nv_counters.o
+[59/195] Building C object secure_fw/partitions/protected_storage/CMakeFiles/tfm_app_rot_partition_ps.dir/__/__/__/platform/ext/common/syscalls_stub.o
+[60/195] Building C object secure_fw/partitions/crypto/tfpsacrypto/nrf_security_src/drivers/nrf_oberon/CMakeFiles/oberon_psa_driver.dir/opt/nordic/ncs/v3.4.2/modules/crypto/oberon-psa-crypto/drivers/oberon/oberon_ecdh.o
+[61/195] Building C object secure_fw/partitions/protected_storage/CMakeFiles/tfm_app_rot_partition_ps.dir/ps_object_table.o
+[62/195] Building C object secure_fw/partitions/crypto/tfpsacrypto/nrf_security_src/drivers/nrf_oberon/CMakeFiles/oberon_psa_driver.dir/opt/nordic/ncs/v3.4.2/modules/crypto/oberon-psa-crypto/drivers/oberon/oberon_helpers.o
+[63/195] Building C object secure_fw/partitions/crypto/tfpsacrypto/nrf_security_src/drivers/nrf_oberon/CMakeFiles/oberon_psa_driver.dir/opt/nordic/ncs/v3.4.2/modules/crypto/oberon-psa-crypto/drivers/oberon/oberon_ecdsa.o
+[64/195] Building C object secure_fw/partitions/crypto/tfpsacrypto/nrf_security_src/drivers/nrf_oberon/CMakeFiles/oberon_psa_driver.dir/opt/nordic/ncs/v3.4.2/modules/crypto/oberon-psa-crypto/drivers/oberon/oberon_eddsa.o
+[65/195] Building C object secure_fw/partitions/protected_storage/CMakeFiles/tfm_app_rot_partition_ps.dir/__/__/__/generated/secure_fw/partitions/internal_trusted_storage/auto_generated/load_info_tfm_internal_trusted_storage.o
+[66/195] Building C object secure_fw/partitions/crypto/tfpsacrypto/nrf_security_src/drivers/nrf_oberon/CMakeFiles/oberon_psa_driver.dir/opt/nordic/ncs/v3.4.2/modules/crypto/oberon-psa-crypto/drivers/oberon/oberon_ec_keys.o
+[67/195] Building C object secure_fw/partitions/protected_storage/CMakeFiles/tfm_app_rot_partition_ps.dir/__/__/__/generated/secure_fw/partitions/crypto/auto_generated/load_info_tfm_crypto.o
+[68/195] Building C object secure_fw/partitions/protected_storage/CMakeFiles/tfm_app_rot_partition_ps.dir/__/__/__/generated/secure_fw/partitions/protected_storage/auto_generated/load_info_tfm_protected_storage.o
+[69/195] Building C object secure_fw/partitions/crypto/tfpsacrypto/nrf_security_src/drivers/nrf_oberon/CMakeFiles/oberon_psa_driver.dir/opt/nordic/ncs/v3.4.2/modules/crypto/oberon-psa-crypto/drivers/oberon/oberon_jpake.o
+[70/195] Building C object secure_fw/partitions/protected_storage/CMakeFiles/tfm_app_rot_partition_ps.dir/__/ns_agent_tz/load_info_ns_agent_tz.o
+[71/195] Building C object secure_fw/partitions/crypto/tfpsacrypto/nrf_security_src/drivers/nrf_oberon/CMakeFiles/oberon_psa_driver.dir/opt/nordic/ncs/v3.4.2/modules/crypto/oberon-psa-crypto/drivers/oberon/oberon_srp.o
+[72/195] Building C object secure_fw/partitions/internal_trusted_storage/CMakeFiles/tfm_psa_rot_partition_its.dir/flash_fs/its_flash_fs_mblock.o
+[73/195] Building C object secure_fw/partitions/crypto/tfpsacrypto/nrf_security_src/drivers/nrf_oberon/CMakeFiles/oberon_psa_driver.dir/opt/nordic/ncs/v3.4.2/modules/crypto/oberon-psa-crypto/drivers/oberon/oberon_spake2p.o
+[74/195] Building C object secure_fw/partitions/protected_storage/CMakeFiles/tfm_app_rot_partition_ps.dir/__/__/__/generated/secure_fw/partitions/platform/auto_generated/load_info_tfm_platform.o
+[75/195] Building C object secure_fw/partitions/protected_storage/CMakeFiles/tfm_app_rot_partition_ps.dir/crypto/ps_crypto_interface.o
+[76/195] Building C object secure_fw/partitions/crypto/tfpsacrypto/nrf_security_src/drivers/nrf_oberon/CMakeFiles/oberon_psa_driver.dir/opt/nordic/ncs/v3.4.2/modules/crypto/oberon-psa-crypto/drivers/oberon/oberon_wpa3_sae.o
+[77/195] Building C object secure_fw/partitions/crypto/tfpsacrypto/nrf_security_src/drivers/nrf_oberon/CMakeFiles/oberon_psa_driver.dir/opt/nordic/ncs/v3.4.2/modules/crypto/oberon-psa-crypto/drivers/oberon/oberon_ml_dsa.o
+[78/195] Building C object secure_fw/partitions/crypto/tfpsacrypto/nrf_security_src/drivers/nrf_oberon/CMakeFiles/oberon_psa_driver.dir/opt/nordic/ncs/v3.4.2/modules/crypto/oberon-psa-crypto/drivers/oberon/oberon_ml_kem.o
+[79/195] Building C object secure_fw/partitions/crypto/tfpsacrypto/nrf_security_src/core/nrf_oberon/CMakeFiles/psa_core.dir/opt/nordic/ncs/v3.4.2/modules/crypto/oberon-psa-crypto/platform/platform.o
+[80/195] Building C object secure_fw/partitions/crypto/tfpsacrypto/nrf_security_src/drivers/nrf_oberon/CMakeFiles/oberon_psa_driver.dir/opt/nordic/ncs/v3.4.2/modules/crypto/oberon-psa-crypto/drivers/oberon/oberon_hash.o
+[81/195] Building C object secure_fw/partitions/crypto/tfpsacrypto/nrf_security_src/core/nrf_oberon/CMakeFiles/psa_core.dir/opt/nordic/ncs/v3.4.2/modules/crypto/oberon-psa-crypto/platform/platform_util.o
+[82/195] Building C object secure_fw/partitions/crypto/tfpsacrypto/nrf_security_src/core/nrf_oberon/CMakeFiles/psa_core.dir/opt/nordic/ncs/v3.4.2/modules/crypto/oberon-psa-crypto/utilities/constant_time.o
+[83/195] Building C object secure_fw/partitions/crypto/tfpsacrypto/nrf_security_src/drivers/nrf_oberon/CMakeFiles/oberon_psa_driver.dir/opt/nordic/ncs/v3.4.2/modules/crypto/oberon-psa-crypto/drivers/oberon/oberon_rsa.o
+[84/195] Building C object platform/CMakeFiles/platform_s.dir/opt/nordic/ncs/v3.4.2/modules/hal/nordic/nrfx/drivers/src/nrfx_uarte.o
+[85/195] Building C object secure_fw/partitions/crypto/tfpsacrypto/nrf_security_src/drivers/nrf_oberon/CMakeFiles/oberon_psa_driver.dir/opt/nordic/ncs/v3.4.2/modules/crypto/oberon-psa-crypto/drivers/oberon/oberon_lms.o
+[86/195] Building C object secure_fw/partitions/crypto/tfpsacrypto/nrf_security_src/drivers/nrf_oberon/CMakeFiles/oberon_psa_driver.dir/opt/nordic/ncs/v3.4.2/modules/crypto/oberon-psa-crypto/drivers/oberon/oberon_key_derivation.o
+[87/195] Building C object secure_fw/partitions/crypto/tfpsacrypto/nrf_security_src/drivers/nrf_oberon/CMakeFiles/oberon_psa_driver.dir/opt/nordic/ncs/v3.4.2/modules/crypto/oberon-psa-crypto/drivers/oberon/oberon_mac.o
+[88/195] Building C object secure_fw/partitions/crypto/tfpsacrypto/nrf_security_src/core/nrf_oberon/CMakeFiles/psa_core.dir/opt/nordic/ncs/v3.4.2/modules/crypto/oberon-psa-crypto/core/psa_crypto_client.o
+[89/195] Building C object secure_fw/partitions/crypto/tfpsacrypto/nrf_security_src/CMakeFiles/nrf_security_utils.dir/utils/nrf_security_mutexes.o
+[90/195] Building C object secure_fw/partitions/crypto/tfpsacrypto/nrf_security_src/drivers/nrf_oberon/CMakeFiles/oberon_psa_driver.dir/opt/nordic/ncs/v3.4.2/modules/crypto/oberon-psa-crypto/drivers/oberon/oberon_aead.o
+[91/195] Building C object secure_fw/partitions/crypto/tfpsacrypto/nrf_security_src/drivers/nrf_oberon/CMakeFiles/oberon_psa_driver.dir/opt/nordic/ncs/v3.4.2/modules/crypto/oberon-psa-crypto/drivers/oberon/oberon_xmss.o
+[92/195] Building C object secure_fw/partitions/crypto/tfpsacrypto/nrf_security_src/core/nrf_oberon/CMakeFiles/psa_core.dir/opt/nordic/ncs/v3.4.2/modules/crypto/oberon-psa-crypto/core/psa_crypto_storage.o
+[93/195] Building C object secure_fw/partitions/crypto/tfpsacrypto/nrf_security_src/core/nrf_oberon/CMakeFiles/psa_core.dir/opt/nordic/ncs/v3.4.2/modules/crypto/oberon-psa-crypto/core/psa_crypto_slot_management.o
+[94/195] Building C object secure_fw/partitions/crypto/tfpsacrypto/nrf_security_src/CMakeFiles/nrf_security_utils.dir/utils/nrf_security_mem_helpers.o
+[95/195] Building C object secure_fw/partitions/crypto/tfpsacrypto/nrf_security_src/CMakeFiles/crypto_service_tfpsacrypto.dir/opt/nordic/ncs/v3.4.2/modules/crypto/oberon-psa-crypto/platform/memory_buffer_alloc.o
+[96/195] Linking C static library platform/libplatform_s.a
+[97/195] Building C object secure_fw/partitions/crypto/tfpsacrypto/nrf_security_src/CMakeFiles/nrf_security_utils.dir/utils/nrf_security_events.o
+[98/195] Building C object secure_fw/partitions/crypto/tfpsacrypto/nrf_security_src/CMakeFiles/nrf_security_utils.dir/utils/nrf_security_core.o
+[99/195] Building C object secure_fw/partitions/crypto/CMakeFiles/tfm_psa_rot_partition_crypto.dir/crypto_cipher.o
+[100/195] Building C object secure_fw/partitions/crypto/CMakeFiles/tfm_psa_rot_partition_crypto.dir/crypto_alloc.o
+[101/195] Building C object secure_fw/partitions/crypto/CMakeFiles/tfm_psa_rot_partition_crypto.dir/crypto_init.o
+[102/195] Linking C static library secure_fw/partitions/platform/libtfm_psa_rot_partition_platform.a
+[103/195] Building C object secure_fw/partitions/crypto/CMakeFiles/tfm_psa_rot_partition_crypto.dir/crypto_hash.o
+[104/195] Building C object secure_fw/partitions/crypto/CMakeFiles/tfm_psa_rot_partition_crypto.dir/crypto_mac.o
+[105/195] Building C object secure_fw/partitions/crypto/CMakeFiles/tfm_psa_rot_partition_crypto.dir/crypto_asymmetric.o
+[106/195] Building C object secure_fw/partitions/crypto/CMakeFiles/tfm_psa_rot_partition_crypto.dir/crypto_library.o
+[107/195] Building C object secure_fw/partitions/crypto/CMakeFiles/tfm_psa_rot_partition_crypto.dir/__/__/__/generated/secure_fw/partitions/crypto/auto_generated/intermedia_tfm_crypto.o
+[108/195] Linking C static library secure_fw/partitions/internal_trusted_storage/libtfm_psa_rot_partition_its.a
+[109/195] Building C object secure_fw/partitions/crypto/CMakeFiles/tfm_psa_rot_partition_crypto.dir/crypto_key_derivation.o
+[110/195] Building C object secure_fw/partitions/crypto/CMakeFiles/tfm_psa_rot_partition_crypto.dir/crypto_rng.o
+[111/195] Building C object secure_fw/partitions/lib/runtime/CMakeFiles/tfm_sprt.dir/__/__/__/__/platform/ext/common/syscalls_stub.o
+[112/195] Building C object secure_fw/partitions/lib/runtime/CMakeFiles/tfm_sprt.dir/crt_memcmp.o
+[113/195] Building C object secure_fw/partitions/crypto/CMakeFiles/tfm_psa_rot_partition_crypto.dir/crypto_key_management.o
+[114/195] Building C object secure_fw/partitions/crypto/CMakeFiles/tfm_psa_rot_partition_crypto.dir/crypto_aead.o
+[115/195] Building C object secure_fw/partitions/crypto/CMakeFiles/tfm_psa_rot_partition_crypto.dir/psa_driver_api/tfm_builtin_key_loader.o
+[116/195] Building C object secure_fw/partitions/crypto/tfpsacrypto/nrf_security_src/core/nrf_oberon/CMakeFiles/psa_core.dir/opt/nordic/ncs/v3.4.2/nrf/subsys/nrf_security/src/psa_crypto_driver_wrappers.o
+[117/195] Building C object secure_fw/partitions/lib/runtime/CMakeFiles/tfm_sprt.dir/crt_memmove.o
+[118/195] Building C object secure_fw/partitions/crypto/CMakeFiles/tfm_psa_rot_partition_crypto.dir/crypto_pake.o
+[119/195] Building C object secure_fw/partitions/crypto/CMakeFiles/tfm_psa_rot_partition_crypto.dir/crypto_key_wrapping.o
+[120/195] Building C object secure_fw/partitions/lib/runtime/CMakeFiles/tfm_sprt.dir/crt_strnlen.o
+[121/195] Building C object secure_fw/partitions/lib/runtime/CMakeFiles/tfm_sprt.dir/crt_exit.o
+[122/195] Building C object secure_fw/partitions/lib/runtime/CMakeFiles/tfm_sprt.dir/crt_strlen.o
+[123/195] Building C object secure_fw/partitions/lib/runtime/CMakeFiles/tfm_sprt.dir/crt_vprintf.o
+[124/195] Building C object secure_fw/partitions/lib/runtime/CMakeFiles/tfm_sprt.dir/service_api.o
+[125/195] Linking C static library secure_fw/partitions/protected_storage/libtfm_app_rot_partition_ps.a
+[126/195] Building C object secure_fw/partitions/lib/runtime/CMakeFiles/tfm_sprt.dir/__/__/__/shared/crt_memcpy.o
+[127/195] Building C object secure_fw/partitions/lib/runtime/CMakeFiles/tfm_sprt.dir/__/__/__/shared/crt_memset.o
+[128/195] Building C object secure_fw/partitions/lib/runtime/CMakeFiles/tfm_sprt.dir/crt_start.o
+[129/195] Building C object secure_fw/partitions/lib/runtime/CMakeFiles/tfm_sprt.dir/__/__/__/shared/crt_strncmp.o
+[130/195] Building C object secure_fw/partitions/lib/runtime/CMakeFiles/tfm_sprt.dir/sprt_partition_metadata_indicator.o
+[131/195] Building C object secure_fw/partitions/lib/runtime/CMakeFiles/tfm_sprt.dir/assert.o
+[132/195] Building C object secure_fw/partitions/lib/runtime/CMakeFiles/tfm_sprt.dir/sfn_common_thread.o
+[133/195] Building C object secure_fw/partitions/lib/runtime/CMakeFiles/tfm_sprt.dir/psa_api_ipc.o
+[134/195] Building C object secure_fw/partitions/lib/runtime/CMakeFiles/tfm_sprt.dir/__/__/__/__/interface/src/tfm_its_api.o
+[135/195] Building C object secure_fw/partitions/lib/runtime/CMakeFiles/tfm_sprt.dir/__/__/__/__/interface/src/tfm_platform_api.o
+[136/195] Building C object secure_fw/partitions/lib/runtime/CMakeFiles/tfm_sprt.dir/__/__/__/__/interface/src/tfm_psa_call.o
+[137/195] Building C object secure_fw/partitions/lib/runtime/CMakeFiles/tfm_sprt.dir/__/__/__/__/lib/tfm_log_unpriv/src/tfm_log_unpriv.o
+[138/195] Building C object secure_fw/partitions/lib/runtime/CMakeFiles/tfm_sprt.dir/__/__/__/__/lib/tfm_vprintf/src/tfm_vprintf.o
+[139/195] Linking C static library secure_fw/partitions/crypto/tfpsacrypto/nrf_security_src/drivers/nrf_oberon/liboberon_psa_driver.a
+[140/195] Building C object secure_fw/partitions/lib/runtime/CMakeFiles/tfm_sprt.dir/__/__/__/__/interface/src/tfm_ps_api.o
+[141/195] Building C object secure_fw/spm/CMakeFiles/tfm_spm.dir/core/utilities.o
+[142/195] Building C object secure_fw/partitions/lib/runtime/CMakeFiles/tfm_sprt.dir/__/__/__/__/platform/ext/common/tfm_hal_sp_logdev_periph.o
+[143/195] Building C object secure_fw/partitions/lib/runtime/CMakeFiles/tfm_sprt.dir/__/__/__/spm/core/psa_interface_thread_fn_call.o
+[144/195] Building C object secure_fw/spm/CMakeFiles/tfm_spm.dir/core/tfm_boot_data.o
+[145/195] Building C object secure_fw/spm/CMakeFiles/tfm_spm.dir/core/main.o
+[146/195] Building C object secure_fw/spm/CMakeFiles/tfm_spm.dir/core/arch/tfm_arch.o
+[147/195] Building C object secure_fw/spm/CMakeFiles/tfm_spm.dir/core/psa_read_write_skip_api.o
+[148/195] Building C object secure_fw/spm/CMakeFiles/tfm_spm.dir/core/rom_loader.o
+[149/195] Building C object secure_fw/spm/CMakeFiles/tfm_spm.dir/core/spm_ipc.o
+[150/195] Building C object secure_fw/spm/CMakeFiles/tfm_spm.dir/core/psa_version_api.o
+[151/195] Building C object secure_fw/spm/CMakeFiles/tfm_spm.dir/core/psa_call_api.o
+[152/195] Building C object secure_fw/spm/CMakeFiles/tfm_spm.dir/core/tfm_svcalls.o
+[153/195] Building C object secure_fw/spm/CMakeFiles/tfm_spm.dir/core/tfm_pools.o
+[154/195] Building C object secure_fw/partitions/lib/runtime/CMakeFiles/tfm_sprt.dir/__/__/__/__/interface/src/tfm_crypto_api.o
+[155/195] Building C object secure_fw/spm/CMakeFiles/tfm_spm.dir/core/thread.o
+[156/195] Building C object secure_fw/spm/CMakeFiles/tfm_spm.dir/core/backend_ipc.o
+[157/195] Building C object secure_fw/spm/CMakeFiles/tfm_spm.dir/core/psa_api.o
+[158/195] Building C object secure_fw/spm/CMakeFiles/tfm_spm.dir/core/spm_connection_pool.o
+[159/195] Building C object secure_fw/spm/CMakeFiles/tfm_spm.dir/ns_client_ext/tfm_spm_ns_ctx.o
+[160/195] Building C object secure_fw/spm/CMakeFiles/tfm_spm.dir/core/arch/tfm_arch_v8m_main.o
+[161/195] Building C object secure_fw/spm/CMakeFiles/tfm_spm.dir/__/partitions/ns_agent_tz/ns_agent_tz_v80m.o
+[162/195] Building C object secure_fw/spm/CMakeFiles/tfm_spm.dir/__/__/platform/ext/target/nordic_nrf/common/core/tfm_hal_platform_common.o
+[163/195] Building C object secure_fw/spm/CMakeFiles/tfm_spm.dir/__/__/platform/ext/target/nordic_nrf/common/core/target_cfg.o
+[164/195] Building C object secure_fw/spm/CMakeFiles/tfm_spm.dir/__/__/platform/ext/common/tfm_hal_nvic.o
+[165/195] Building C object secure_fw/spm/CMakeFiles/tfm_spm.dir/__/__/platform/ext/target/nordic_nrf/common/core/secure_peripherals_defs.o
+[166/195] Building C object secure_fw/spm/CMakeFiles/tfm_spm.dir/__/__/platform/ext/target/nordic_nrf/common/core/faults.o
+[167/195] Building C object secure_fw/spm/CMakeFiles/tfm_spm.dir/__/__/platform/ext/common/syscalls_stub.o
+[168/195] Building C object secure_fw/spm/CMakeFiles/tfm_spm.dir/__/__/generated/secure_fw/partitions/internal_trusted_storage/auto_generated/load_info_tfm_internal_trusted_storage.o
+[169/195] Building C object secure_fw/spm/CMakeFiles/tfm_spm.dir/__/__/generated/secure_fw/partitions/protected_storage/auto_generated/load_info_tfm_protected_storage.o
+[170/195] Building C object secure_fw/spm/CMakeFiles/tfm_spm.dir/__/__/generated/secure_fw/partitions/crypto/auto_generated/load_info_tfm_crypto.o
+[171/195] Building C object secure_fw/spm/CMakeFiles/tfm_spm.dir/__/__/platform/ext/target/nordic_nrf/common/core/tfm_hal_isolation.o
+[172/195] Building C object secure_fw/spm/CMakeFiles/tfm_spm.dir/__/partitions/ns_agent_tz/load_info_ns_agent_tz.o
+[173/195] Building C object secure_fw/spm/CMakeFiles/tfm_spm.dir/__/__/generated/secure_fw/partitions/platform/auto_generated/load_info_tfm_platform.o
+[174/195] Building C object platform/target/nrf91/nrf_common/CMakeFiles/tfm_s_scatter.dir/__/__/__/__/generated/platform/ext/common/gcc/tfm_common_s.ld
+[175/195] Building C object secure_fw/CMakeFiles/tfm_s.dir/__/platform/ext/common/faults.o
+[176/195] Building C object secure_fw/CMakeFiles/tfm_s.dir/__/platform/ext/target/nordic_nrf/common/core/startup.o
+[177/195] Building C object secure_fw/CMakeFiles/tfm_s.dir/__/platform/ext/common/syscalls_stub.o
+[178/195] Building C object secure_fw/CMakeFiles/tfm_s.dir/__/generated/secure_fw/partitions/crypto/auto_generated/load_info_tfm_crypto.o
+[179/195] Building C object secure_fw/CMakeFiles/tfm_s.dir/partitions/ns_agent_tz/psa_api_veneers_v80m.o
+[180/195] Building C object secure_fw/CMakeFiles/tfm_s.dir/__/platform/ext/target/nordic_nrf/common/core/startup_nrf91.o
+[181/195] Building C object secure_fw/CMakeFiles/tfm_s.dir/__/generated/secure_fw/partitions/protected_storage/auto_generated/load_info_tfm_protected_storage.o
+[182/195] Building C object secure_fw/CMakeFiles/tfm_s.dir/__/generated/secure_fw/partitions/internal_trusted_storage/auto_generated/load_info_tfm_internal_trusted_storage.o
+[183/195] Building C object secure_fw/CMakeFiles/tfm_s.dir/__/generated/secure_fw/partitions/platform/auto_generated/load_info_tfm_platform.o
+[184/195] Building C object secure_fw/spm/CMakeFiles/tfm_spm.dir/__/__/platform/ext/target/nordic_nrf/common/core/target_cfg_53_91.o
+[185/195] Building C object secure_fw/CMakeFiles/tfm_s.dir/partitions/ns_agent_tz/load_info_ns_agent_tz.o
+[186/195] Building C object secure_fw/partitions/crypto/tfpsacrypto/nrf_security_src/core/nrf_oberon/CMakeFiles/psa_core.dir/opt/nordic/ncs/v3.4.2/modules/crypto/oberon-psa-crypto/core/psa_crypto.o
+[187/195] Linking C static library secure_fw/partitions/crypto/tfpsacrypto/nrf_security_src/core/nrf_oberon/libpsa_core.a
+[188/195] Linking C static library secure_fw/partitions/crypto/tfpsacrypto/nrf_security_src/libnrf_security_utils.a
+[189/195] Linking C static library secure_fw/partitions/crypto/tfpsacrypto/nrf_security_src/libcrypto_service_tfpsacrypto.a
+[190/195] Linking C static library secure_fw/partitions/crypto/libtfm_psa_rot_partition_crypto.a
+[191/195] Linking C static library secure_fw/partitions/lib/runtime/libtfm_sprt.a
+[192/195] Linking C static library secure_fw/spm/libtfm_spm.a
+[193/195] Linking C executable bin/tfm_s.axf
+Memory region         Used Size  Region Size  %age Used
+           FLASH:       97748 B       256 KB     37.29%
+             RAM:       45552 B        88 KB     50.55%
+[194/195] Generating ../bin/tfm_s.bin, ../bin/tfm_s.elf, ../bin/tfm_s.hex
+[195/195] Linking C static library secure_fw/libtfm_s_veneers.a
+[19/349] Performing install step for 'tfm'
+-- Install configuration: "MinSizeRel"
+----- Installing platform NS -----
+[20/349] Completed 'tfm'
+[21/349] Building C object zephyr/lib/heap/CMakeFiles/heap_constants.dir/heap_constants.c.obj
+[22/349] Generating ../../include/generated/zephyr/heap_constants.h
+[23/349] Building C object zephyr/CMakeFiles/offsets.dir/arch/arm/core/offsets/offsets.c.obj
+[24/349] Generating include/generated/zephyr/offsets.h
+[25/349] Building C object modules/nrf/subsys/nrf_security/src/CMakeFiles/mbedcrypto.dir/opt/nordic/ncs/v3.4.2/modules/crypto/oberon-psa-crypto/utilities/asn1parse.c.obj
+[26/349] Building C object modules/nrf/subsys/nrf_security/src/CMakeFiles/mbedcrypto.dir/opt/nordic/ncs/v3.4.2/modules/crypto/oberon-psa-crypto/utilities/pkcs5.c.obj
+[27/349] Building C object modules/nrf/subsys/nrf_security/src/CMakeFiles/mbedcrypto.dir/opt/nordic/ncs/v3.4.2/modules/crypto/oberon-psa-crypto/legacy_sub/src/bignum_core.c.obj
+[28/349] Building C object modules/nrf/subsys/nrf_security/src/CMakeFiles/mbedcrypto.dir/opt/nordic/ncs/v3.4.2/modules/crypto/oberon-psa-crypto/utilities/pem.c.obj
+[29/349] Building C object modules/nrf/subsys/nrf_security/src/CMakeFiles/mbedcrypto.dir/opt/nordic/ncs/v3.4.2/modules/crypto/oberon-psa-crypto/legacy_sub/src/bignum.c.obj
+[30/349] Building C object modules/nrf/subsys/nrf_security/src/CMakeFiles/mbedcrypto.dir/opt/nordic/ncs/v3.4.2/modules/crypto/oberon-psa-crypto/legacy_sub/src/ecp.c.obj
+[31/349] Building C object modules/nrf/subsys/nrf_security/src/CMakeFiles/mbedcrypto.dir/opt/nordic/ncs/v3.4.2/modules/crypto/oberon-psa-crypto/utilities/asn1write.c.obj
+[32/349] Building C object modules/nrf/subsys/nrf_security/src/CMakeFiles/mbedcrypto.dir/opt/nordic/ncs/v3.4.2/modules/crypto/oberon-psa-crypto/utilities/oid.c.obj
+[33/349] Building C object modules/nrf/subsys/nrf_security/src/CMakeFiles/nrf_security_utils.dir/utils/nrf_security_mem_helpers.c.obj
+[34/349] Building C object modules/nrf/subsys/nrf_security/src/CMakeFiles/mbedcrypto.dir/opt/nordic/ncs/v3.4.2/modules/crypto/oberon-psa-crypto/platform/memory_buffer_alloc.c.obj
+[35/349] Building C object modules/nrf/subsys/nrf_security/src/CMakeFiles/mbedcrypto.dir/opt/nordic/ncs/v3.4.2/modules/crypto/oberon-psa-crypto/extras/md.c.obj
+[36/349] Building C object modules/nrf/subsys/nrf_security/src/CMakeFiles/mbedcrypto.dir/opt/nordic/ncs/v3.4.2/modules/crypto/oberon-psa-crypto/utilities/base64.c.obj
+[37/349] Building C object modules/nrf/subsys/nrf_security/src/CMakeFiles/mbedcrypto.dir/opt/nordic/ncs/v3.4.2/modules/crypto/oberon-psa-crypto/legacy_sub/src/ecp_curves.c.obj
+[38/349] Building C object modules/nrf/subsys/nrf_security/src/CMakeFiles/mbedcrypto.dir/opt/nordic/ncs/v3.4.2/modules/crypto/oberon-psa-crypto/extras/pk_wrap.c.obj
+[39/349] Building C object modules/nrf/subsys/nrf_security/src/CMakeFiles/mbedcrypto.dir/opt/nordic/ncs/v3.4.2/modules/crypto/oberon-psa-crypto/extras/pk.c.obj
+[40/349] Building C object modules/nrf/subsys/nrf_security/src/CMakeFiles/mbedcrypto.dir/opt/nordic/ncs/v3.4.2/modules/crypto/oberon-psa-crypto/extras/pk_ecc.c.obj
+[41/349] Building C object modules/nrf/subsys/nrf_security/src/CMakeFiles/nrf_security_utils.dir/utils/nrf_security_core.c.obj
+[42/349] Building C object modules/nrf/subsys/nrf_security/src/CMakeFiles/mbedcrypto.dir/opt/nordic/ncs/v3.4.2/modules/crypto/oberon-psa-crypto/extras/pk_rsa.c.obj
+[43/349] Building C object modules/nrf/subsys/nrf_security/src/CMakeFiles/mbedcrypto.dir/opt/nordic/ncs/v3.4.2/modules/crypto/oberon-psa-crypto/legacy_sub/src/psa_util_internal.c.obj
+[44/349] Building C object modules/nrf/subsys/nrf_security/src/CMakeFiles/mbedcrypto.dir/opt/nordic/ncs/v3.4.2/modules/crypto/oberon-psa-crypto/extras/nist_kw.c.obj
+[45/349] Building C object modules/nrf/subsys/nrf_security/src/CMakeFiles/nrf_security_utils.dir/utils/nrf_security_mutexes.c.obj
+[46/349] Building C object modules/nrf/subsys/nrf_security/src/CMakeFiles/mbedcrypto.dir/opt/nordic/ncs/v3.4.2/modules/crypto/oberon-psa-crypto/extras/pkparse.c.obj
+[47/349] Building C object modules/nrf/subsys/nrf_security/src/CMakeFiles/nrf_security_utils.dir/utils/nrf_security_events.c.obj
+[48/349] Building C object modules/nrf/subsys/nrf_security/src/CMakeFiles/mbedcrypto.dir/opt/nordic/ncs/v3.4.2/modules/crypto/oberon-psa-crypto/extras/pkwrite.c.obj
+[49/349] Building C object modules/mbedtls/mbedtls/library/CMakeFiles/mbedx509.dir/mbedtls_config.c.obj
+[50/349] Building C object modules/nrf/subsys/nrf_security/src/CMakeFiles/mbedcrypto.dir/opt/nordic/ncs/v3.4.2/modules/crypto/oberon-psa-crypto/core/psa_util.c.obj
+[51/349] Building C object modules/mbedtls/mbedtls/library/CMakeFiles/mbedx509.dir/error.c.obj
+[52/349] Building C object modules/nrf/subsys/nrf_security/src/CMakeFiles/mbedcrypto.dir/opt/nordic/ncs/v3.4.2/modules/crypto/oberon-psa-crypto/platform/platform_util.c.obj
+[53/349] Building C object modules/mbedtls/mbedtls/library/CMakeFiles/mbedx509.dir/pkcs7.c.obj
+[54/349] Building C object modules/nrf/subsys/nrf_security/src/CMakeFiles/mbedcrypto.dir/opt/nordic/ncs/v3.4.2/modules/crypto/oberon-psa-crypto/utilities/constant_time.c.obj
+[55/349] Building C object modules/mbedtls/mbedtls/library/CMakeFiles/mbedx509.dir/x509_create.c.obj
+[56/349] Building C object modules/mbedtls/mbedtls/library/CMakeFiles/mbedx509.dir/x509.c.obj
+[57/349] Building C object modules/mbedtls/mbedtls/library/CMakeFiles/mbedx509.dir/x509_crl.c.obj
+[58/349] Building C object modules/mbedtls/mbedtls/library/CMakeFiles/mbedx509.dir/x509_crt.c.obj
+[59/349] Building C object modules/mbedtls/mbedtls/library/CMakeFiles/mbedx509.dir/x509_csr.c.obj
+[60/349] Building C object modules/mbedtls/mbedtls/library/CMakeFiles/mbedx509.dir/x509_oid.c.obj
+[61/349] Linking C static library modules/nrf/subsys/nrf_security/src/libnrf_security_utils.a
+[62/349] Building C object modules/mbedtls/mbedtls/library/CMakeFiles/mbedx509.dir/x509write.c.obj
+[63/349] Building C object modules/mbedtls/mbedtls/library/CMakeFiles/mbedx509.dir/x509write_crt.c.obj
+[64/349] Building C object modules/mbedtls/mbedtls/library/CMakeFiles/mbedx509.dir/x509write_csr.c.obj
+[65/349] Building C object zephyr/arch/common/CMakeFiles/isr_tables.dir/isr_tables.c.obj
+[66/349] Building C object modules/trusted-firmware-m/CMakeFiles/tfm_api.dir/src/zephyr_tfm_log.c.obj
+[67/349] Building C object modules/trusted-firmware-m/CMakeFiles/tfm_api.dir/__/__/tfm/api_ns/interface/src/tfm_platform_api.c.obj
+[68/349] Building C object modules/trusted-firmware-m/CMakeFiles/tfm_api.dir/__/__/tfm/api_ns/interface/src/tfm_its_api.c.obj
+[69/349] Building C object modules/trusted-firmware-m/CMakeFiles/tfm_api.dir/__/__/tfm/api_ns/interface/src/tfm_tz_psa_ns_api.c.obj
+[70/349] Building C object CMakeFiles/app.dir/opt/nordic/ncs/v3.4.2/nrfxlib/nrf_modem/shmem.c.obj
+[71/349] Building C object modules/trusted-firmware-m/CMakeFiles/tfm_api.dir/__/__/tfm/api_ns/interface/src/tfm_ps_api.c.obj
+[72/349] Building C object CMakeFiles/app.dir/src/telemetry.c.obj
+[73/349] Building C object modules/trusted-firmware-m/CMakeFiles/tfm_api.dir/interface/interface.c.obj
+[74/349] Linking C static library modules/nrf/subsys/nrf_security/src/libmbedcrypto.a
+[75/349] Building C object modules/trusted-firmware-m/CMakeFiles/tfm_api.dir/__/__/tfm/api_ns/interface/src/tfm_ioctl_core_ns_api.c.obj
+[76/349] Building C object CMakeFiles/app.dir/src/main.c.obj
+[77/349] Building C object zephyr/CMakeFiles/zephyr.dir/lib/libc/validate_libc.c.obj
+[78/349] Building C object zephyr/CMakeFiles/zephyr.dir/lib/os/sem.c.obj
+[79/349] Building C object CMakeFiles/app.dir/src/sensors.c.obj
+[80/349] Building C object zephyr/CMakeFiles/zephyr.dir/lib/utils/dec.c.obj
+[81/349] Building C object zephyr/CMakeFiles/zephyr.dir/lib/os/thread_entry.c.obj
+[82/349] Building C object zephyr/CMakeFiles/zephyr.dir/lib/os/printk.c.obj
+[83/349] Building C object zephyr/CMakeFiles/zephyr.dir/lib/utils/hex.c.obj
+[84/349] Building C object zephyr/CMakeFiles/zephyr.dir/lib/utils/set.c.obj
+[85/349] Building C object CMakeFiles/app.dir/src/cellular.c.obj
+[86/349] Building C object zephyr/CMakeFiles/zephyr.dir/lib/os/assert.c.obj
+[87/349] Building C object zephyr/CMakeFiles/zephyr.dir/lib/os/clock.c.obj
+[88/349] Building C object modules/trusted-firmware-m/CMakeFiles/tfm_api.dir/__/__/tfm/api_ns/interface/src/tfm_crypto_api.c.obj
+[89/349] Building C object zephyr/CMakeFiles/zephyr.dir/lib/utils/bitmask.c.obj
+[90/349] Building C object zephyr/CMakeFiles/zephyr.dir/lib/os/cbprintf_complete.c.obj
+[91/349] Building C object zephyr/CMakeFiles/zephyr.dir/lib/utils/timeutil.c.obj
+[92/349] Building C object zephyr/CMakeFiles/zephyr.dir/lib/os/cbprintf_packaged.c.obj
+[93/349] Building C object zephyr/CMakeFiles/zephyr.dir/lib/utils/last_section_id.c.obj
+[94/349] Building C object zephyr/CMakeFiles/zephyr.dir/misc/generated/configs.c.obj
+[95/349] Building C object zephyr/CMakeFiles/zephyr.dir/lib/utils/ring_buffer.c.obj
+[96/349] Building C object zephyr/CMakeFiles/zephyr.dir/lib/heap/heap.c.obj
+[97/349] Building C object zephyr/CMakeFiles/zephyr.dir/lib/utils/getopt/getopt_common.c.obj
+[98/349] Building C object zephyr/CMakeFiles/zephyr.dir/lib/utils/notify.c.obj
+[99/349] Building C object zephyr/CMakeFiles/zephyr.dir/lib/utils/getopt/getopt.c.obj
+[100/349] Generating linker_zephyr_pre0.cmd
+[101/349] Building C object zephyr/CMakeFiles/zephyr.dir/opt/nordic/ncs/v3.4.2/nrf/subsys/partition_manager/flash_map_partition_manager.c.obj
+[102/349] Building C object zephyr/CMakeFiles/zephyr.dir/subsys/mem_mgmt/mem_attr.c.obj
+[103/349] Building C object zephyr/CMakeFiles/zephyr.dir/subsys/tracing/tracing_none.c.obj
+[104/349] Linking C static library zephyr/arch/common/libisr_tables.a
+[105/349] Building C object zephyr/arch/common/CMakeFiles/arch__common.dir/init.c.obj
+[106/349] Building C object zephyr/CMakeFiles/zephyr.dir/subsys/net/lib/utils/addr_utils.c.obj
+[107/349] Building C object zephyr/CMakeFiles/zephyr.dir/opt/nordic/ncs/v3.4.2/nrf/lib/boot_banner/banner.c.obj
+[108/349] Building C object zephyr/CMakeFiles/zephyr.dir/lib/utils/onoff.c.obj
+[109/349] Building C object zephyr/CMakeFiles/zephyr.dir/lib/utils/rb.c.obj
+[110/349] Building ASM object zephyr/arch/arch/arm/core/CMakeFiles/arch__arm__core.dir/nmi_on_reset.S.obj
+[111/349] Building C object zephyr/CMakeFiles/zephyr.dir/lib/utils/bitarray.c.obj
+[112/349] Building ASM object zephyr/arch/arch/arm/core/cortex_m/CMakeFiles/arch__arm__core__cortex_m.dir/fault_s.S.obj
+[113/349] Building C object zephyr/arch/common/CMakeFiles/arch__common.dir/sw_isr_common.c.obj
+[114/349] Building ASM object zephyr/arch/arch/arm/core/cortex_m/CMakeFiles/arch__arm__core__cortex_m.dir/vector_table.S.obj
+[115/349] Building ASM object zephyr/arch/arch/arm/core/cortex_m/CMakeFiles/arch__arm__core__cortex_m.dir/reset.S.obj
+[116/349] Building C object zephyr/arch/common/CMakeFiles/arch__common.dir/xip.c.obj
+[117/349] Building ASM object zephyr/arch/arch/arm/core/cortex_m/CMakeFiles/arch__arm__core__cortex_m.dir/svc.S.obj
+[118/349] Building C object zephyr/arch/arch/arm/core/CMakeFiles/arch__arm__core.dir/fatal.c.obj
+[119/349] Building ASM object zephyr/arch/arch/arm/core/cortex_m/CMakeFiles/arch__arm__core__cortex_m.dir/swap_helper.S.obj
+[120/349] Building C object zephyr/arch/arch/arm/core/CMakeFiles/arch__arm__core.dir/nmi.c.obj
+[121/349] Building C object zephyr/arch/arch/arm/core/CMakeFiles/arch__arm__core.dir/tls.c.obj
+[122/349] Building C object zephyr/arch/arch/arm/core/cortex_m/CMakeFiles/arch__arm__core__cortex_m.dir/irq_manage.c.obj
+[123/349] Building C object zephyr/arch/arch/arm/core/cortex_m/CMakeFiles/arch__arm__core__cortex_m.dir/fpu.c.obj
+[124/349] Building C object zephyr/arch/arch/arm/core/cortex_m/CMakeFiles/arch__arm__core__cortex_m.dir/fault.c.obj
+[125/349] Building C object zephyr/arch/arch/arm/core/cortex_m/CMakeFiles/arch__arm__core__cortex_m.dir/prep_c.c.obj
+[126/349] Building C object zephyr/arch/arch/arm/core/cortex_m/CMakeFiles/arch__arm__core__cortex_m.dir/cpu_idle.c.obj
+[127/349] Building C object zephyr/arch/arch/arm/core/cortex_m/CMakeFiles/arch__arm__core__cortex_m.dir/scb.c.obj
+[128/349] Building ASM object zephyr/arch/arch/arm/core/cortex_m/CMakeFiles/arch__arm__core__cortex_m.dir/__aeabi_read_tp.S.obj
+[129/349] Building C object zephyr/arch/arch/arm/core/cortex_m/CMakeFiles/arch__arm__core__cortex_m.dir/irq_init.c.obj
+[130/349] Building C object zephyr/arch/arch/arm/core/cortex_m/CMakeFiles/arch__arm__core__cortex_m.dir/thread.c.obj
+[131/349] Building C object zephyr/arch/arch/arm/core/cortex_m/CMakeFiles/arch__arm__core__cortex_m.dir/thread_abort.c.obj
+[132/349] Building C object zephyr/arch/arch/arm/core/cortex_m/CMakeFiles/arch__arm__core__cortex_m.dir/exc_exit.c.obj
+[133/349] Building C object zephyr/lib/libc/picolibc/CMakeFiles/lib__libc__picolibc.dir/errno_wrap.c.obj
+[134/349] Building C object zephyr/lib/libc/common/CMakeFiles/lib__libc__common.dir/source/time/time.c.obj
+[135/349] Building C object zephyr/arch/arch/arm/core/cortex_m/CMakeFiles/arch__arm__core__cortex_m.dir/isr_wrapper.c.obj
+[136/349] Building C object zephyr/lib/libc/picolibc/CMakeFiles/lib__libc__picolibc.dir/assert.c.obj
+[137/349] Building C object zephyr/lib/libc/picolibc/CMakeFiles/lib__libc__picolibc.dir/exit.c.obj
+[138/349] Building C object zephyr/arch/arch/arm/core/mpu/CMakeFiles/arch__arm__core__mpu.dir/arm_mpu_regions.c.obj
+[139/349] Building C object zephyr/lib/libc/picolibc/CMakeFiles/lib__libc__picolibc.dir/cbprintf.c.obj
+[140/349] Building C object zephyr/arch/arch/arm/core/cortex_m/cmse/CMakeFiles/arch__arm__core__cortex_m__cmse.dir/arm_core_cmse.c.obj
+[141/349] Building C object zephyr/lib/libc/picolibc/CMakeFiles/lib__libc__picolibc.dir/stdio.c.obj
+[142/349] Building C object zephyr/arch/arch/arm/core/mpu/CMakeFiles/arch__arm__core__mpu.dir/arm_core_mpu.c.obj
+[143/349] Building C object zephyr/lib/libc/picolibc/CMakeFiles/lib__libc__picolibc.dir/chk_fail.c.obj
+[144/349] Building C object zephyr/lib/libc/picolibc/CMakeFiles/lib__libc__picolibc.dir/locks.c.obj
+[145/349] Building C object zephyr/lib/libc/common/CMakeFiles/lib__libc__common.dir/source/stdlib/abort.c.obj
+[146/349] Building C object zephyr/lib/posix/c_lib_ext/CMakeFiles/lib__posix__c_lib_ext.dir/fnmatch.c.obj
+[147/349] Building C object zephyr/lib/posix/c_lib_ext/CMakeFiles/lib__posix__c_lib_ext.dir/getopt_shim.c.obj
+[148/349] Building C object zephyr/lib/posix/c_lib_ext/CMakeFiles/lib__posix__c_lib_ext.dir/getentropy.c.obj
+[149/349] Building C object zephyr/arch/arch/arm/core/mpu/CMakeFiles/arch__arm__core__mpu.dir/arm_mpu.c.obj
+[150/349] Building C object zephyr/soc/soc/nrf9151/CMakeFiles/soc__nordic.dir/validate_binding_headers.c.obj
+[151/349] Building C object zephyr/soc/soc/nrf9151/CMakeFiles/soc__nordic.dir/validate_base_addresses.c.obj
+[152/349] Building C object zephyr/lib/libc/common/CMakeFiles/lib__libc__common.dir/source/stdlib/malloc.c.obj
+[153/349] Building C object zephyr/soc/soc/nrf9151/CMakeFiles/soc__nordic.dir/validate_enabled_instances.c.obj
+[154/349] Building C object zephyr/soc/soc/nrf9151/CMakeFiles/soc__nordic.dir/nrf91/soc.c.obj
+[155/349] Building C object zephyr/lib/os/zvfs/CMakeFiles/lib__os__zvfs.dir/zvfs_poll.c.obj
+[156/349] Building C object zephyr/lib/os/zvfs/CMakeFiles/lib__os__zvfs.dir/zvfs_fdtable.c.obj
+[157/349] Building C object zephyr/subsys/crc/CMakeFiles/subsys__crc.dir/crc8_sw.c.obj
+[158/349] Building C object zephyr/lib/os/zvfs/CMakeFiles/lib__os__zvfs.dir/zvfs_select.c.obj
+[159/349] Building C object zephyr/subsys/crc/CMakeFiles/subsys__crc.dir/crc4_sw.c.obj
+[160/349] Building C object zephyr/subsys/crc/CMakeFiles/subsys__crc.dir/crc7_sw.c.obj
+[161/349] Building C object zephyr/subsys/crc/CMakeFiles/subsys__crc.dir/crc16_sw.c.obj
+[162/349] Building C object zephyr/subsys/crc/CMakeFiles/subsys__crc.dir/crc24_sw.c.obj
+[163/349] Building C object zephyr/lib/net_buf/CMakeFiles/lib__net_buf.dir/buf_simple.c.obj
+[164/349] Building C object zephyr/soc/soc/nrf9151/CMakeFiles/soc__nordic.dir/common/gppi_init.c.obj
+[165/349] Building C object zephyr/subsys/crc/CMakeFiles/subsys__crc.dir/crc32c_sw.c.obj
+[166/349] Building C object zephyr/lib/net_buf/CMakeFiles/lib__net_buf.dir/buf.c.obj
+[167/349] Building C object zephyr/subsys/crc/CMakeFiles/subsys__crc.dir/crc32k_4_2_sw.c.obj
+[168/349] Building C object zephyr/subsys/crc/CMakeFiles/subsys__crc.dir/crc32_sw.c.obj
+[169/349] Building C object zephyr/subsys/random/CMakeFiles/subsys__random.dir/random_entropy_device.c.obj
+[170/349] Building C object zephyr/subsys/net/ip/CMakeFiles/subsys__net__ip.dir/net_timeout.c.obj
+[171/349] Building C object zephyr/subsys/net/CMakeFiles/subsys__net.dir/lib/sockets/getaddrinfo.c.obj
+[172/349] Building C object zephyr/soc/soc/nrf9151/CMakeFiles/soc__nordic.dir/common/soc_secure.c.obj
+[173/349] Building C object zephyr/subsys/net/l2/offloaded_netdev/CMakeFiles/subsys__net__l2__offloaded_netdev.dir/offloaded_netdev.c.obj
+[174/349] Building C object zephyr/subsys/net/CMakeFiles/subsys__net.dir/lib/sockets/sockets_misc.c.obj
+[175/349] Building C object zephyr/subsys/net/CMakeFiles/subsys__net.dir/lib/sockets/socket_offload.c.obj
+[176/349] Building C object zephyr/subsys/net/CMakeFiles/subsys__net.dir/lib/sockets/sockets.c.obj
+[177/349] Building C object zephyr/soc/soc/nrf9151/CMakeFiles/soc__nordic.dir/common/gpiote_nrfx.c.obj
+[178/349] Building C object zephyr/subsys/net/ip/CMakeFiles/subsys__net__ip.dir/net_tc.c.obj
+[179/349] Building C object zephyr/subsys/net/ip/CMakeFiles/subsys__net__ip.dir/net_core.c.obj
+[180/349] Building C object zephyr/subsys/net/ip/CMakeFiles/subsys__net__ip.dir/icmpv4.c.obj
+[181/349] Building C object zephyr/subsys/net/ip/CMakeFiles/subsys__net__ip.dir/ipv4.c.obj
+[182/349] Building C object zephyr/subsys/net/ip/CMakeFiles/subsys__net__ip.dir/icmpv6.c.obj
+[183/349] Building C object zephyr/subsys/net/ip/CMakeFiles/subsys__net__ip.dir/connection.c.obj
+[184/349] Building C object zephyr/subsys/net/ip/CMakeFiles/subsys__net__ip.dir/utils.c.obj
+[185/349] Building C object zephyr/subsys/net/ip/CMakeFiles/subsys__net__ip.dir/nbr.c.obj
+[186/349] Building C object zephyr/subsys/net/ip/CMakeFiles/subsys__net__ip.dir/icmp.c.obj
+[187/349] Building C object zephyr/subsys/net/ip/CMakeFiles/subsys__net__ip.dir/ipv6_mld.c.obj
+[188/349] Building C object zephyr/drivers/adc/CMakeFiles/drivers__adc.dir/adc_common.c.obj
+[189/349] Building C object zephyr/drivers/entropy/CMakeFiles/drivers__entropy.dir/entropy_psa_crypto.c.obj
+[190/349] Building C object zephyr/subsys/net/ip/CMakeFiles/subsys__net__ip.dir/net_pkt.c.obj
+[191/349] Building C object zephyr/subsys/net/ip/CMakeFiles/subsys__net__ip.dir/udp.c.obj
+[192/349] Building C object zephyr/drivers/console/CMakeFiles/drivers__console.dir/uart_console.c.obj
+[193/349] Building C object zephyr/subsys/net/CMakeFiles/subsys__net.dir/lib/sockets/sockets_inet.c.obj
+[194/349] Building C object zephyr/subsys/net/ip/CMakeFiles/subsys__net__ip.dir/ipv6.c.obj
+[195/349] Building C object zephyr/drivers/pinctrl/CMakeFiles/drivers__pinctrl.dir/common.c.obj
+[196/349] Building C object zephyr/drivers/adc/CMakeFiles/drivers__adc.dir/adc_nrfx_saadc.c.obj
+[197/349] Building C object zephyr/drivers/clock_control/CMakeFiles/drivers__clock_control.dir/clock_control_nrf.c.obj
+[198/349] Building C object zephyr/subsys/net/ip/CMakeFiles/subsys__net__ip.dir/route.c.obj
+[199/349] Building C object zephyr/subsys/net/ip/CMakeFiles/subsys__net__ip.dir/net_context.c.obj
+[200/349] Building C object zephyr/drivers/w1/CMakeFiles/drivers__w1.dir/w1_common.c.obj
+[201/349] Building C object zephyr/drivers/timer/CMakeFiles/drivers__timer.dir/sys_clock_init.c.obj
+[202/349] Building C object zephyr/drivers/sensor/maxim/ds18b20/CMakeFiles/drivers__sensor__maxim__ds18b20.dir/ds18b20.c.obj
+[203/349] Building C object modules/nrf/lib/nrf_modem_lib/CMakeFiles/..__nrf__lib__nrf_modem_lib.dir/nrf_modem_lib.c.obj
+[204/349] Building C object zephyr/drivers/pinctrl/CMakeFiles/drivers__pinctrl.dir/pinctrl_nrf.c.obj
+[205/349] Building C object zephyr/drivers/w1/CMakeFiles/drivers__w1.dir/w1_zephyr_gpio.c.obj
+[206/349] Building C object zephyr/drivers/w1/CMakeFiles/drivers__w1.dir/w1_net.c.obj
+[207/349] Building C object zephyr/drivers/timer/CMakeFiles/drivers__timer.dir/nrf_rtc_timer.c.obj
+[208/349] Building C object modules/nrf/lib/nrf_modem_lib/CMakeFiles/..__nrf__lib__nrf_modem_lib.dir/cfun_hooks.c.obj
+[209/349] Building C object modules/nrf/lib/nrf_modem_lib/CMakeFiles/..__nrf__lib__nrf_modem_lib.dir/nrf_modem_os.c.obj
+[210/349] Building C object modules/nrf/lib/at_parser/CMakeFiles/..__nrf__lib__at_parser.dir/generated/at_match.c.obj
+[211/349] Building C object modules/nrf/lib/nrf_modem_lib/CMakeFiles/..__nrf__lib__nrf_modem_lib.dir/fault.c.obj
+[212/349] Building C object modules/nrf/lib/at_parser/CMakeFiles/..__nrf__lib__at_parser.dir/at_parser.c.obj
+[213/349] Building C object zephyr/subsys/net/ip/CMakeFiles/subsys__net__ip.dir/ipv6_nbr.c.obj
+[214/349] Building C object zephyr/drivers/gpio/CMakeFiles/drivers__gpio.dir/gpio_nrfx.c.obj
+[215/349] Building C object modules/nrf/lib/nrf_modem_lib/CMakeFiles/..__nrf__lib__nrf_modem_lib.dir/sanity.c.obj
+[216/349] Building C object modules/nrf/lib/at_monitor/CMakeFiles/..__nrf__lib__at_monitor.dir/at_monitor.c.obj
+[217/349] Building C object modules/nrf/lib/lte_link_control/CMakeFiles/..__nrf__lib__lte_link_control.dir/lte_lc_modem_hooks.c.obj
+[218/349] Building C object modules/nrf/lib/lte_link_control/CMakeFiles/..__nrf__lib__lte_link_control.dir/lte_lc.c.obj
+[219/349] Building C object modules/nrf/lib/lte_link_control/CMakeFiles/..__nrf__lib__lte_link_control.dir/common/helpers.c.obj
+[220/349] Building C object modules/nrf/lib/lte_link_control/CMakeFiles/..__nrf__lib__lte_link_control.dir/common/work_q.c.obj
+[221/349] Building C object modules/nrf/lib/lte_link_control/CMakeFiles/..__nrf__lib__lte_link_control.dir/common/event_handler_list.c.obj
+[222/349] Building C object modules/nrf/lib/lte_link_control/CMakeFiles/..__nrf__lib__lte_link_control.dir/modules/cfun.c.obj
+[223/349] Building C object modules/nrf/subsys/nrf_security/src/zephyr/CMakeFiles/mbedtls_zephyr.dir/opt/nordic/ncs/v3.4.2/modules/crypto/oberon-psa-crypto/platform/platform.c.obj
+[224/349] Building C object modules/nrf/lib/nrf_modem_lib/CMakeFiles/..__nrf__lib__nrf_modem_lib.dir/nrf9x_sockets.c.obj
+[225/349] Building C object modules/nrf/lib/lte_link_control/CMakeFiles/..__nrf__lib__lte_link_control.dir/modules/cereg.c.obj
+[226/349] Building C object modules/nrf/lib/lte_link_control/CMakeFiles/..__nrf__lib__lte_link_control.dir/modules/cscon.c.obj
+[227/349] Building C object modules/nrf/lib/lte_link_control/CMakeFiles/..__nrf__lib__lte_link_control.dir/modules/dns.c.obj
+[228/349] Building C object modules/nrf/lib/modem_antenna/CMakeFiles/..__nrf__lib__modem_antenna.dir/modem_antenna.c.obj
+[229/349] Building C object modules/mbedtls/mbedtls/library/CMakeFiles/mbedtls.dir/debug.c.obj
+[230/349] Building C object modules/nrf/lib/lte_link_control/CMakeFiles/..__nrf__lib__lte_link_control.dir/modules/xsystemmode.c.obj
+[231/349] Building C object modules/nrf/subsys/nrf_security/src/zephyr/CMakeFiles/mbedtls_zephyr.dir/psa_crypto_init.c.obj
+[232/349] Linking C static library modules/mbedtls/mbedtls/library/libmbedx509.a
+[233/349] Building C object modules/mbedtls/mbedtls/library/CMakeFiles/mbedtls.dir/mps_trace.c.obj
+[234/349] Building C object modules/mbedtls/mbedtls/library/CMakeFiles/mbedtls.dir/mps_reader.c.obj
+[235/349] Building C object modules/mbedtls/mbedtls/library/CMakeFiles/mbedtls.dir/net_sockets.c.obj
+[236/349] Building C object modules/mbedtls/mbedtls/library/CMakeFiles/mbedtls.dir/ssl_ciphersuites.c.obj
+[237/349] Building C object modules/mbedtls/mbedtls/library/CMakeFiles/mbedtls.dir/ssl_cache.c.obj
+[238/349] Building C object modules/mbedtls/mbedtls/library/CMakeFiles/mbedtls.dir/ssl_client.c.obj
+[239/349] Building C object modules/mbedtls/mbedtls/library/CMakeFiles/mbedtls.dir/ssl_debug_helpers_generated.c.obj
+[240/349] Building C object modules/mbedtls/mbedtls/library/CMakeFiles/mbedtls.dir/ssl_cookie.c.obj
+[241/349] Building C object modules/mbedtls/mbedtls/library/CMakeFiles/mbedtls.dir/ssl_msg.c.obj
+[242/349] Building C object modules/mbedtls/mbedtls/library/CMakeFiles/mbedtls.dir/ssl_tls12_client.c.obj
+[243/349] Building C object modules/mbedtls/mbedtls/library/CMakeFiles/mbedtls.dir/ssl_ticket.c.obj
+[244/349] Building C object modules/mbedtls/mbedtls/library/CMakeFiles/mbedtls.dir/ssl_tls.c.obj
+[245/349] Building C object modules/nrf/modules/trusted-firmware-m/CMakeFiles/tfm_api_nrf.dir/tfm_boards/src/tfm_ioctl_ns_api.c.obj
+[246/349] Building C object modules/nrf/lib/lte_link_control/CMakeFiles/..__nrf__lib__lte_link_control.dir/modules/pdn.c.obj
+[247/349] Building C object modules/mbedtls/mbedtls/library/CMakeFiles/mbedtls.dir/ssl_tls12_server.c.obj
+[248/349] Building C object modules/mbedtls/mbedtls/library/CMakeFiles/mbedtls.dir/ssl_tls13_server.c.obj
+[249/349] Building C object modules/mbedtls/mbedtls/library/CMakeFiles/mbedtls.dir/version_features.c.obj
+[250/349] Building C object modules/mbedtls/mbedtls/library/CMakeFiles/mbedtls.dir/ssl_tls13_keys.c.obj
+[251/349] Building C object modules/mbedtls/mbedtls/library/CMakeFiles/mbedtls.dir/ssl_tls13_generic.c.obj
+[252/349] Building C object modules/mbedtls/mbedtls/library/CMakeFiles/mbedtls.dir/timing.c.obj
+[253/349] Building C object modules/mbedtls/mbedtls/library/CMakeFiles/mbedtls.dir/version.c.obj
+[254/349] Building C object modules/mbedtls/mbedtls/library/CMakeFiles/mbedtls.dir/ssl_tls13_client.c.obj
+[255/349] Building C object modules/nrf/modules/trusted-firmware-m/CMakeFiles/..__nrf__modules__trusted-firmware-m.dir/fault.c.obj
+[256/349] Linking C static library modules/trusted-firmware-m/libtfm_api.a
+[257/349] Building C object modules/hal_nordic/modules/hal_nordic/nrfx/CMakeFiles/nrfx.dir/opt/nordic/ncs/v3.4.2/modules/hal/nordic/nrfx/bsp/stable/mdk/system_nrf91.c.obj
+[258/349] Building C object modules/hal_nordic/modules/hal_nordic/nrfx/CMakeFiles/nrfx.dir/opt/nordic/ncs/v3.4.2/modules/hal/nordic/nrfx/drivers/src/nrfx_clock_hfclk192m.c.obj
+[259/349] Building C object modules/hal_nordic/modules/hal_nordic/nrfx/CMakeFiles/nrfx.dir/opt/nordic/ncs/v3.4.2/modules/hal/nordic/nrfx/drivers/src/nrfx_clock_hfclkaudio.c.obj
+[260/349] Building C object modules/hal_nordic/modules/hal_nordic/nrfx/CMakeFiles/nrfx.dir/nrfx_glue.c.obj
+[261/349] Building C object zephyr/subsys/net/ip/CMakeFiles/subsys__net__ip.dir/net_if.c.obj
+[262/349] Building C object modules/hal_nordic/modules/hal_nordic/nrfx/CMakeFiles/nrfx.dir/opt/nordic/ncs/v3.4.2/modules/hal/nordic/nrfx/helpers/nrfx_flag32_allocator.c.obj
+[263/349] Building C object modules/hal_nordic/modules/hal_nordic/nrfx/CMakeFiles/nrfx.dir/opt/nordic/ncs/v3.4.2/modules/hal/nordic/nrfx/drivers/src/nrfx_clock_xo.c.obj
+[264/349] Building C object modules/hal_nordic/modules/hal_nordic/nrfx/CMakeFiles/nrfx.dir/opt/nordic/ncs/v3.4.2/modules/hal/nordic/nrfx/drivers/src/nrfx_clock_hfclk.c.obj
+[265/349] Building C object modules/hal_nordic/modules/hal_nordic/nrfx/CMakeFiles/nrfx.dir/opt/nordic/ncs/v3.4.2/modules/hal/nordic/nrfx/drivers/src/nrfx_clock_xo24m.c.obj
+[266/349] Building C object modules/hal_nordic/modules/hal_nordic/nrfx/CMakeFiles/nrfx.dir/opt/nordic/ncs/v3.4.2/modules/hal/nordic/nrfx/drivers/src/nrfx_clock_lfclk.c.obj
+[267/349] Building C object modules/hal_nordic/modules/hal_nordic/nrfx/CMakeFiles/nrfx.dir/opt/nordic/ncs/v3.4.2/modules/hal/nordic/nrfx/drivers/src/nrfx_clock.c.obj
+[268/349] Building C object modules/hal_nordic/modules/hal_nordic/nrfx/CMakeFiles/nrfx.dir/opt/nordic/ncs/v3.4.2/modules/hal/nordic/nrfx/drivers/src/nrfx_ipc.c.obj
+[269/349] Building C object modules/hal_nordic/modules/hal_nordic/nrfx/CMakeFiles/nrfx.dir/opt/nordic/ncs/v3.4.2/modules/hal/nordic/nrfx/drivers/src/nrfx_nvmc.c.obj
+[270/349] Building C object zephyr/kernel/CMakeFiles/kernel.dir/errno.c.obj
+[271/349] Building C object zephyr/kernel/CMakeFiles/kernel.dir/banner.c.obj
+[272/349] Building C object zephyr/kernel/CMakeFiles/kernel.dir/busy_wait.c.obj
+[273/349] Building C object zephyr/kernel/CMakeFiles/kernel.dir/main_weak.c.obj
+[274/349] Building C object zephyr/kernel/CMakeFiles/kernel.dir/device.c.obj
+[275/349] Building C object modules/hal_nordic/modules/hal_nordic/nrfx/CMakeFiles/nrfx.dir/opt/nordic/ncs/v3.4.2/modules/hal/nordic/nrfx/helpers/nrfx_gppi_dppi.c.obj
+[276/349] Building C object zephyr/kernel/CMakeFiles/kernel.dir/fatal.c.obj
+[277/349] Building C object zephyr/kernel/CMakeFiles/kernel.dir/version.c.obj
+[278/349] Building C object zephyr/kernel/CMakeFiles/kernel.dir/init.c.obj
+[279/349] Building C object zephyr/kernel/CMakeFiles/kernel.dir/kheap.c.obj
+[280/349] Building C object zephyr/kernel/CMakeFiles/kernel.dir/mem_slab.c.obj
+[281/349] Building C object zephyr/kernel/CMakeFiles/kernel.dir/float.c.obj
+[282/349] Building C object zephyr/kernel/CMakeFiles/kernel.dir/idle.c.obj
+[283/349] Building C object modules/hal_nordic/modules/hal_nordic/nrfx/CMakeFiles/nrfx.dir/opt/nordic/ncs/v3.4.2/modules/hal/nordic/nrfx/drivers/src/nrfx_saadc.c.obj
+[284/349] Building C object zephyr/kernel/CMakeFiles/kernel.dir/mailbox.c.obj
+[285/349] Building C object zephyr/kernel/CMakeFiles/kernel.dir/msg_q.c.obj
+[286/349] Building C object zephyr/kernel/CMakeFiles/kernel.dir/stack.c.obj
+[287/349] Building C object zephyr/kernel/CMakeFiles/kernel.dir/queue.c.obj
+[288/349] Building C object zephyr/kernel/CMakeFiles/kernel.dir/sem.c.obj
+[289/349] Building C object zephyr/kernel/CMakeFiles/kernel.dir/system_work_q.c.obj
+[290/349] Building C object zephyr/kernel/CMakeFiles/kernel.dir/mutex.c.obj
+[291/349] Building C object zephyr/kernel/CMakeFiles/kernel.dir/condvar.c.obj
+[292/349] Building C object zephyr/kernel/CMakeFiles/kernel.dir/thread.c.obj
+[293/349] Linking C static library app/libapp.a
+[294/349] Building C object zephyr/kernel/CMakeFiles/kernel.dir/dynamic_disabled.c.obj
+[295/349] Building C object zephyr/CMakeFiles/zephyr_pre0.dir/misc/empty_file.c.obj
+[296/349] Building C object zephyr/kernel/CMakeFiles/kernel.dir/timeslicing.c.obj
+[297/349] Building C object zephyr/kernel/CMakeFiles/kernel.dir/timer.c.obj
+[298/349] Building C object zephyr/kernel/CMakeFiles/kernel.dir/mempool.c.obj
+[299/349] Building C object zephyr/kernel/CMakeFiles/kernel.dir/pipe.c.obj
+[300/349] Building C object zephyr/kernel/CMakeFiles/kernel.dir/work.c.obj
+[301/349] Linking C static library zephyr/libzephyr.a
+[302/349] Building C object zephyr/kernel/CMakeFiles/kernel.dir/poll.c.obj
+[303/349] Linking C static library zephyr/arch/common/libarch__common.a
+[304/349] Building C object zephyr/kernel/CMakeFiles/kernel.dir/timeout.c.obj
+[305/349] Linking C static library zephyr/arch/arch/arm/core/libarch__arm__core.a
+[306/349] Linking C static library zephyr/arch/arch/arm/core/cortex_m/cmse/libarch__arm__core__cortex_m__cmse.a
+[307/349] Linking C static library zephyr/arch/arch/arm/core/mpu/libarch__arm__core__mpu.a
+[308/349] Linking C static library zephyr/lib/posix/c_lib_ext/liblib__posix__c_lib_ext.a
+[309/349] Linking C static library zephyr/lib/libc/common/liblib__libc__common.a
+[310/349] Linking C static library zephyr/lib/libc/picolibc/liblib__libc__picolibc.a
+[311/349] Linking C static library zephyr/lib/net_buf/liblib__net_buf.a
+[312/349] Linking C static library zephyr/arch/arch/arm/core/cortex_m/libarch__arm__core__cortex_m.a
+[313/349] Linking C static library zephyr/subsys/random/libsubsys__random.a
+[314/349] Linking C static library zephyr/lib/os/zvfs/liblib__os__zvfs.a
+[315/349] Linking C static library zephyr/soc/soc/nrf9151/libsoc__nordic.a
+[316/349] Linking C static library zephyr/subsys/net/l2/offloaded_netdev/libsubsys__net__l2__offloaded_netdev.a
+[317/349] Linking C static library zephyr/subsys/crc/libsubsys__crc.a
+[318/349] Linking C static library zephyr/subsys/net/libsubsys__net.a
+[319/349] Building C object modules/hal_nordic/modules/hal_nordic/nrfx/CMakeFiles/nrfx.dir/opt/nordic/ncs/v3.4.2/modules/hal/nordic/nrfx/drivers/src/nrfx_gpiote.c.obj
+[320/349] Building C object zephyr/kernel/CMakeFiles/kernel.dir/sched.c.obj
+[321/349] Linking C static library zephyr/drivers/adc/libdrivers__adc.a
+[322/349] Linking C static library zephyr/drivers/clock_control/libdrivers__clock_control.a
+[323/349] Linking C static library zephyr/drivers/console/libdrivers__console.a
+[324/349] Linking C static library zephyr/drivers/entropy/libdrivers__entropy.a
+[325/349] Linking C static library zephyr/drivers/pinctrl/libdrivers__pinctrl.a
+[326/349] Linking C static library zephyr/drivers/gpio/libdrivers__gpio.a
+[327/349] Linking C static library zephyr/drivers/sensor/maxim/ds18b20/libdrivers__sensor__maxim__ds18b20.a
+[328/349] Linking C static library zephyr/subsys/net/ip/libsubsys__net__ip.a
+[329/349] Linking C static library zephyr/drivers/timer/libdrivers__timer.a
+[330/349] Linking C static library zephyr/drivers/w1/libdrivers__w1.a
+[331/349] Linking C static library modules/nrf/lib/at_parser/lib..__nrf__lib__at_parser.a
+[332/349] Linking C static library modules/nrf/lib/at_monitor/lib..__nrf__lib__at_monitor.a
+[333/349] Linking C static library modules/nrf/lib/nrf_modem_lib/lib..__nrf__lib__nrf_modem_lib.a
+[334/349] Linking C static library modules/nrf/lib/modem_antenna/lib..__nrf__lib__modem_antenna.a
+[335/349] Linking C static library modules/nrf/subsys/nrf_security/src/zephyr/libmbedtls_zephyr.a
+[336/349] Linking C static library modules/nrf/modules/trusted-firmware-m/lib..__nrf__modules__trusted-firmware-m.a
+[337/349] Linking C static library modules/nrf/modules/trusted-firmware-m/libtfm_api_nrf.a
+[338/349] Linking C static library modules/nrf/lib/lte_link_control/lib..__nrf__lib__lte_link_control.a
+[339/349] Linking C static library modules/hal_nordic/modules/hal_nordic/nrfx/libnrfx.a
+[340/349] Linking C static library modules/mbedtls/mbedtls/library/libmbedtls.a
+[341/349] Linking C static library zephyr/kernel/libkernel.a
+[342/349] Building C object zephyr/drivers/serial/CMakeFiles/drivers__serial.dir/uart_nrfx_uarte.c.obj
+[343/349] Linking C static library zephyr/drivers/serial/libdrivers__serial.a
+[344/349] Linking C executable zephyr/zephyr_pre0.elf; Logical command for additional byproducts on target: zephyr_pre0
+[345/349] Generating linker.cmd
+[346/349] Generating isr_tables.c, isr_tables_vt.ld, isr_tables_swi.ld
+[347/349] Building C object zephyr/CMakeFiles/zephyr_final.dir/misc/empty_file.c.obj
+[348/349] Building C object zephyr/CMakeFiles/zephyr_final.dir/isr_tables.c.obj
+[349/349] Linking C executable zephyr/zephyr.elf
+Memory region         Used Size  Region Size  %age Used
+           FLASH:      112788 B       672 KB     16.39%
+             RAM:       38088 B     154264 B     24.69%
+        IDT_LIST:           0 B        32 KB      0.00%
+Generating files from /tmp/bluesense-a06g55vg/build/firmware/zephyr/zephyr.elf for board: nrf9151dk/nrf9151/ns
+[7/10] No install step for 'firmware'
+[8/10] Completed 'firmware'
+[9/10] cd /tmp/bluesense-a06g55vg/build/_sysbuild && /opt/nordic/ncs/toolchains/fa36dcc52a/bin/cmake -E true
+[10/10] Generating ../merged.hex
