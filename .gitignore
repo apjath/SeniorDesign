@@ -1,0 +1,27 @@
+# Credentials and secrets
+.env
+.env.*
+!.env.example
+*.pem
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# React / Node.js
+node_modules/
+dist/
+
+# Compiled files
+*.o
+*.out
+build/
+
+# macOS
+.DS_Store
+
+# Logs
+*.log
