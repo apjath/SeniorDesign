@@ -10,6 +10,30 @@
 #include <netinet/in.h>
 #include <unistd.h>
 
+#ifdef ENABLE_INGEST
+#include <curl/curl.h>
+static void forward_record(const std::string &record) {
+    const char *url = std::getenv("INGEST_URL");
+    const char *token = std::getenv("INGEST_TOKEN");
+    if (!url || !token) return;
+    CURL *curl = curl_easy_init();
+    if (!curl) return;
+    std::string auth = std::string("Authorization: Bearer ") + token;
+    curl_slist *headers = curl_slist_append(nullptr, "Content-Type: application/json");
+    headers = curl_slist_append(headers, auth.c_str());
+    curl_easy_setopt(curl, CURLOPT_URL, url);
+    curl_easy_setopt(curl, CURLOPT_HTTPHEADER, headers);
+    curl_easy_setopt(curl, CURLOPT_POSTFIELDS, record.c_str());
+    curl_easy_setopt(curl, CURLOPT_POSTFIELDSIZE, static_cast<long>(record.size()));
+    curl_easy_setopt(curl, CURLOPT_TIMEOUT_MS, 4000L);
+    curl_easy_setopt(curl, CURLOPT_WRITEFUNCTION, +[](char *, size_t a, size_t b, void *) -> size_t { return a*b; });
+    auto result = curl_easy_perform(curl);
+    long status = 0; curl_easy_getinfo(curl, CURLINFO_RESPONSE_CODE, &status);
+    if (result != CURLE_OK || status < 200 || status >= 300) std::cerr << "Ingestion failed: " << result << " HTTP " << status << std::endl;
+    curl_slist_free_all(headers); curl_easy_cleanup(curl);
+}
+#endif
+
 int main(int argc, char **argv)
 {
     int port = 8080;
@@ -81,6 +105,9 @@ int main(int argc, char **argv)
             if (newline != std::string::npos) {
                 record.resize(newline);
                 std::cout << "Received: " << record << std::endl;
+                #ifdef ENABLE_INGEST
+                forward_record(record);
+                #endif
                 complete = true;
             }
         }
