@@ -2,7 +2,7 @@
 #define APP_CONFIG_H
 
 /* TCP endpoint from the supplied cellular client; receiver is server.cpp. */
-#define SERVER_IP "44.220.162.17"
+#define SERVER_IP "54.211.214.222"
 #define SERVER_PORT 8080
 #define SAMPLE_INTERVAL_MS 2000
 #define SEND_INTERVAL_MS 10000
